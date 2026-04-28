@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218">
+<rect width="100%" height="100%" fill="#faf3e0"/>
+<rect x="20" y="20" width="860" height="178" rx="24" ry="24" fill="#ffffff" stroke="#b89f7f" stroke-width="3"/>
+<text x="50" y="70" font-family="serif" font-size="30" fill="#473724">
+<tspan x="50" y="70">Passionately curious</tspan>
+<tspan x="50" y="116">No special talent, he said</tspan>
+<tspan x="50" y="162">Einstein&#x27;s wisdom shines</tspan>
+</text>
+</svg>
